@@ -284,9 +284,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-**Project Maintainer**: [Your Name](mailto:your.email@example.com)
+**Project Maintainer**: [Harsh Yadav](mailto:your.email@example.com)
 
-**Project Link**: [https://github.com/yourusername/renewxhub](https://github.com/yourusername/renewxhub)
+**Project Link**: [https://github.com/Harsh110904/RenewXHub](https://github.com/yourusername/renewxhub)
 
 ---
 
